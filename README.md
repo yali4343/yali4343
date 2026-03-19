@@ -2,7 +2,11 @@
 
 ---
 
-- 🎓 Third Year B.Sc. Software & Information Systems Engineering Student  
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yali4343&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
+
+- 🎓 Third Year B.Sc. Software & Information Systems Engineering Student @ BGU
 - 💻 Passionate about software development
 
 ---
