@@ -7,7 +7,6 @@
 </p>
 
 - 🎓 Third Year B.Sc. Software & Information Systems Engineering Student @ BGU
-- 💻 Passionate about software development
 
 ---
 
