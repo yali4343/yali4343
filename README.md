@@ -13,7 +13,7 @@
 ### 🛠️ My Skills
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,git,github,vscode,azure,html,css,js,react,nodejs" />
+  <img src="https://skillicons.dev/icons?i=python,java,git,github,vscode,azure,html,css,js,react,nodejs" />
 </p>
 
 ---
